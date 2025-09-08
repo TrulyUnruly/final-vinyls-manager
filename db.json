@@ -1,0 +1,80 @@
+{
+  "albums": [
+    {
+      "id": "1",
+      "album": "To Pimp a Butterfly",
+      "artist": "Kendrick Lamar",
+      "year": "2015",
+      "description": "To Pimp a Butterfly is the third studio album by the American rapper Kendrick Lamar. It was released on March 15, 2015, by Top Dawg Entertainment, Aftermath Entertainment and Interscope Records. Primarily a hip-hop album, To Pimp a Butterfly incorporates numerous other musical styles spanning the history of African-American music, most prominently jazz, funk, and soul. Lyrically, it features political commentary and personal themes concerning African-American culture, racial inequality, depression, and institutional discrimination. This thematic direction was inspired by Lamar's tour of historic sites during his visit to South Africa, such as Nelson Mandela's jail cell on Robben Island.",
+      "imgUrl": "https://i.discogs.com/5cuBCE4hYBseaYl6jVkSgtcVvoOyPldbh8zkS3rLR8Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3ODQ1/ODQtMTQyNjU1MzAy/NC0zMzUwLmpwZWc.jpeg",
+      "isFavorite": false,
+      "createdAt": "2025-08-09T00:00:00.000Z",
+      "updatedAt": "2025-09-05T04:19:41.509Z"
+    },
+    {
+      "id": "2",
+      "album": "OK Computer",
+      "artist": "Radiohead",
+      "year": "1997",
+      "description": "OK Computer is the third studio album by the English rock band Radiohead, released on 21 May 1997. The lyrics depict a dystopian world fraught with rampant consumerism, capitalism, social alienation, and political malaise, with themes such as transport, technology, insanity, death, modern British life, globalisation and anti-capitalism. In this capacity, OK Computer is said to have prescient insight into the mood of 21st-century life.",
+      "imgUrl": "https://i.discogs.com/F_KSyKjGi2YN5SBttMhdgP2zyNdmHv7HHWvDVGj3Shg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTA3/OTgtMTM4ODYyMzYx/MS0yMzYyLmpwZWc.jpeg",
+      "isFavorite": false,
+      "createdAt": "2025-08-09T00:00:00.000Z",
+      "updatedAt": "2025-09-08T04:17:16.287Z"
+    },
+    {
+      "id": "3",
+      "album": "Sign o' the Times",
+      "artist": "Prince",
+      "year": "1987",
+      "description": "Sign o' the Times is the ninth studio album by the American singer, songwriter, producer, and multi-instrumentalist Prince. It was first released on March 31, 1987, as a double album by Paisley Park Records and Warner Bros. Records. The album is the follow-up to Parade and is Prince's first solo album following his disbanding of the Revolution. The album's songs were largely recorded during 1986 to 1987 in sessions for releases Prince ultimately aborted: Dream Factory, the pseudonymous Camille, and finally the triple album Crystal Ball. Prince eventually compromised with label executives and shortened the length of the release to a double album.",
+      "imgUrl": "https://i.discogs.com/tmb19P9zyKfJ5IY2U_u3KCgTpmOzC5u4O9s4KXW3jCY/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDM3/MTItMTIzODA0MzAx/MC5qcGVn.jpeg",
+      "isFavorite": true,
+      "createdAt": "2025-08-09T00:00:00.000Z",
+      "updatedAt": "2025-09-08T04:17:39.307Z"
+    },
+    {
+      "id": "4",
+      "album": "Back to Black",
+      "artist": "Amy Winehouse",
+      "year": "2006",
+      "description": "Back to Black is the second and final studio album by the English singer-songwriter Amy Winehouse, released on 27 October 2006 by Island Records. Winehouse predominantly based the album on her tumultuous relationship with Blake Fielder-Civil, who temporarily left her to pursue an ex-girlfriend. Their brief separation spurred Winehouse to create an album that explores themes of guilt, grief, infidelity, heartbreak and trauma in a relationship.",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/Amy_Winehouse_-_Back_to_Black_%28album%29.png",
+      "isFavorite": true,
+      "createdAt": "2025-08-09T00:00:00.000Z",
+      "updatedAt": "2025-09-08T04:17:33.069Z"
+    },
+    {
+      "id": "6",
+      "album": "Discovery",
+      "artist": "Daft Punk",
+      "year": "2001",
+      "description": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It marked a shift from the Chicago house of their first album, Homework (1997), to a house style more heavily inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms and childhood nostalgia, compared to the raw electronic music of Homework.",
+      "imgUrl": "https://i.discogs.com/HE2HTU2AEbHjBoLJvNfmCWIRh28VnXgom1dKJ8pyQA4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzU3/OTU1LTE2NDYwOTU1/NDYtOTc5NS5qcGVn.jpeg",
+      "isFavorite": false,
+      "createdAt": "2025-08-09T00:00:00.000Z",
+      "updatedAt": "2025-09-08T04:17:36.549Z"
+    },
+    {
+      "album": "Heroes",
+      "artist": "David Bowie",
+      "year": 1977,
+      "description": "Heroes is the twelfth studio album by the English musician David Bowie, released on 14 October 1977 through RCA Records. Recorded in collaboration with the musician Brian Eno and the producer Tony Visconti, it was the second release of his Berlin Trilogy, following Low, released in January the same year, and the only one wholly recorded in Berlin. Sessions took place in mid-1977 after Bowie completed work on Iggy Pop's second solo album Lust for Life. Much of the same personnel from Low returned for \"Heroes\", augmented by the King Crimson guitarist Robert Fripp.",
+      "imgUrl": "https://i.discogs.com/CR5bSa22ssiYYrDRQimGHuQL3ewg_mzwE5NsXpcqLm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjYx/MjMtMTY1MzU1NDM5/OC0zNzY3LmpwZWc.jpeg",
+      "isFavorite": true,
+      "createdAt": "2025-09-05T03:42:07.880Z",
+      "id": "cf44"
+    },
+    {
+      "id": "5d79",
+      "album": "WildeWoman",
+      "artist": "Lucius",
+      "year": 2013,
+      "description": "Lucius is an American four-piece indie pop band. The group was founded in 2007 by lead vocalists Jess Wolfe and Holly Laessig, joined by drummer Dan Molad, guitarist Peter Lalish, and, formerly, multi-instrumentalist Andrew Burri.[1] Originating in Brooklyn, the band relocated to Los Angeles in 2015.[2][3]",
+      "imgUrl": "https://i.discogs.com/GqL5b1fogSLoXuC-WKBmDp5RHGeSwzHzJLg92yxbgWs/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDUy/NDItMTM4MzAwMjY5/NS02MjgwLmpwZWc.jpeg",
+      "isFavorite": true,
+      "createdAt": "2025-09-05T04:21:33.023Z",
+      "updatedAt": "2025-09-05T04:21:46.165Z"
+    }
+  ]
+}
