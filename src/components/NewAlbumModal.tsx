@@ -1,6 +1,6 @@
 // Import React Bootstrap components for styling
 import { Alert, Button, Form, Modal } from "react-bootstrap";
-
+import { useNavigate } from "react-router-dom";
 // Import React hooks for managing component state
 import { useState } from "react";
 
@@ -12,6 +12,10 @@ interface NewAlbumModalProps {
 
 // NewAlbumModal component for creating new albums
 function NewAlbumModal({ show, onHide }: NewAlbumModalProps) {
+
+  // Navigation hook to redirect after actions
+const navigate = useNavigate();
+
   // State to store the form data
   // We use an object to store all the album fields
   const [formData, setFormData] = useState({
@@ -70,6 +74,8 @@ function NewAlbumModal({ show, onHide }: NewAlbumModalProps) {
         throw new Error("Failed to create album");
       }
 
+      const newAlbum = await response.json();
+
       // Reset form and close modal on success
       setFormData({
         album: "",
@@ -79,7 +85,8 @@ function NewAlbumModal({ show, onHide }: NewAlbumModalProps) {
         imgUrl: "",
       });
       onHide();
-
+    // Navigate to the single album page using the new album's ID
+      navigate(`/albums/${newAlbum.id}`);
       
     } catch (err) {
       setError("Failed to create album. Please try again.");
