@@ -84,7 +84,7 @@ function SingleAlbumPage() {
       try {
         // Make API call to get the specific album
         const response = await fetch(
-          `https://68be5748227c48698f868d36.mockapi.io/albums/${id}`
+          `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${id}`
         );
 
         if (!response.ok) {
@@ -124,7 +124,7 @@ function SingleAlbumPage() {
     try {
       // Make API call to update favorite status
       const response = await fetch(
-        `https://68be5748227c48698f868d36.mockapi.io/albums/${album.id}`,
+        `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${album.id}`,
         {
           method: "PUT",
           headers: {
@@ -171,7 +171,7 @@ function SingleAlbumPage() {
     try {
       // Make API call to update the album
       const response = await fetch(
-        `https://68be5748227c48698f868d36.mockapi.io/albums/${album.id}`,
+        `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${album.id}`,
         {
           method: "PUT",
           headers: {
@@ -213,7 +213,7 @@ function SingleAlbumPage() {
     try {
       // Make API call to delete the album
       const response = await fetch(
-        `https://68be5748227c48698f868d36.mockapi.io/albums/${album.id}`,
+        `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${album.id}`,
         {
           method: "DELETE",
         }

@@ -55,7 +55,7 @@ const navigate = useNavigate();
     try {
       // Make API call to create new album
       const response = await fetch(
-        "https://68be5748227c48698f868d36.mockapi.io/albums",
+        "https://68bf84b89c70953d96efbb84.mockapi.io/albums",
         {
           method: "POST",
           headers: {

@@ -38,7 +38,7 @@ function FavoritesPage() {
       try {
         // Make API call to get all albums and filter for favorites
         const response = await fetch(
-          "https://68be5748227c48698f868d36.mockapi.io/albums"
+          "https://68bf84b89c70953d96efbb84.mockapi.io/albums"
         );
 
         if (!response.ok) {
@@ -72,7 +72,7 @@ function FavoritesPage() {
     try {
       // Make API call to update favorite status
       const response = await fetch(
-        `https://68be5748227c48698f868d36.mockapi.io/albums/${albumId}`,
+        `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${albumId}`,
         {
           method: "PUT",
           headers: {

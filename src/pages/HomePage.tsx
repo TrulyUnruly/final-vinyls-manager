@@ -39,7 +39,7 @@ function HomePage() {
     const fetchFeaturedAlbums = async () => {
       try {
         // Make API call to get all albums
-        const response = await fetch("https://68be5748227c48698f868d36.mockapi.io/albums");
+        const response = await fetch("https://68bf84b89c70953d96efbb84.mockapi.io/albums");
 
         if (!response.ok) {
           throw new Error("Failed to fetch albums");
@@ -69,7 +69,7 @@ function HomePage() {
     try {
       // Make API call to update favorite status
       const response = await fetch(
-        `https://68be5748227c48698f868d36.mockapi.io/albums/${albumId}`,
+        `https://68bf84b89c70953d96efbb84.mockapi.io/albums/${albumId}`,
         {
           method: "PUT",
           headers: {
